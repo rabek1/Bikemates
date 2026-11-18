@@ -1,0 +1,10 @@
+<div class="fixed bottom-5 right-5 z-50 flex flex-col items-center gap-3">
+  <button type="button" data-to-top aria-label="Back to top"
+    class="pointer-events-none grid h-11 w-11 place-items-center rounded-full bg-night text-accent opacity-0 shadow-lg transition hover:bg-black">
+    @include('icons.arrow-up', ['class' => 'h-5 w-5'])
+  </button>
+  <a href="https://wa.me/{{ config('bikemate.contact.whatsapp') }}" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"
+    class="grid h-14 w-14 place-items-center rounded-full bg-[#25d366] text-white shadow-lg transition hover:scale-105">
+    @include('icons.whatsapp', ['class' => 'h-8 w-8', 'sw' => 1.7])
+  </a>
+</div>

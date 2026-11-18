@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body { @apply bg-paper text-navy antialiased; }
+  :focus-visible { @apply outline outline-2 outline-offset-2 outline-navy; }
+}
+@layer components {
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-md px-4 py-2.5 text-sm font-semibold transition-colors; }
+  .btn-primary { @apply btn bg-navy text-white hover:bg-navy-deep; }
+  .btn-accent { @apply btn bg-accent text-navy-deep hover:bg-accent-dark; }
+  .btn-outline { @apply btn border border-navy text-navy hover:bg-navy hover:text-white; }
+  .field { @apply block w-full rounded-md border border-line bg-white px-3 py-2.5 text-sm text-navy placeholder:text-navy-soft/60 focus:border-navy focus:outline-none focus:ring-1 focus:ring-navy; }
+  .label { @apply mb-1.5 block text-sm font-semibold; }
+  .panel { @apply rounded-lg border border-line bg-white; }
+  .th { @apply bg-navy-deep px-5 py-3.5 text-left text-sm font-bold text-white; }
+  .td { @apply px-5 py-4 text-sm; }
+}
+
+@keyframes brand-marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+.brand-marquee-track {
+  animation: brand-marquee 28s linear infinite;
+}
+
+.promo-slide {
+  position: absolute;
+  inset: 0;
+  z-index: 10;
+  opacity: 0;
+  transform: translateX(24px);
+  pointer-events: none;
+  transition: opacity 700ms ease, transform 700ms cubic-bezier(.22,.61,.36,1);
+}
+
+.promo-slide-active {
+  position: relative;
+  z-index: 1;
+  opacity: 1;
+  transform: translateX(0);
+  pointer-events: auto;
+}
+
+.promo-slide-enter-next {
+  transform: translateX(24px);
+}
+
+.promo-slide-enter-prev {
+  transform: translateX(-24px);
+}
+
+.promo-slide-leave-next {
+  opacity: 0;
+  transform: translateX(-24px);
+}
+
+.promo-slide-leave-prev {
+  opacity: 0;
+  transform: translateX(24px);
+}

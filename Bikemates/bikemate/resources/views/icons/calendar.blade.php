@@ -1,0 +1,1 @@
+<svg class="{{ $class ?? 'h-6 w-6' }}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="{{ $sw ?? 1.8 }}" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4 M16 3v4 M3 10h18"/></svg>
