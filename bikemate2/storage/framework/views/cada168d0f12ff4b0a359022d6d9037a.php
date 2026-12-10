@@ -1,0 +1,1 @@
+<svg class="<?php echo e($class ?? 'h-6 w-6'); ?>" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="<?php echo e($sw ?? 1.8); ?>" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg><?php /**PATH D:\Projects\Bikemates\bikemate\resources\views\icons\search.blade.php ENDPATH**/ ?>
